@@ -36,9 +36,22 @@
   </a>
 </p>
 
+## Замеры открыты
+
+<p align="center">
+  <a href="https://ghostlane-project.github.io/ru/benchmarks/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghostlane-project.github.io/benchmarks-card/latest/card-ru-dark.svg">
+      <img src="https://ghostlane-project.github.io/benchmarks-card/latest/card-ru-light.svg" width="100%" alt="Четыре движка рядом: память с большим списком сайтов, память при восьми загрузках, скорость восьми загрузок, время процессора на 1 ГБ.">
+    </picture>
+  </a>
+</p>
+
+Каждый выпуск измеряется рядом с sing-box, Xray-core и mihomo, сначала память. На странице [Бенчмарки](https://ghostlane-project.github.io/ru/benchmarks/) графики, числа, где впереди другой движок, и скрипт, чтобы всё повторить.
+
 ## Код
 
-- **[Ghostlane](https://github.com/ghostlane-project/ghostlane)**, приложение. VPN-клиент для Android, iOS, macOS, Windows, Linux и роутеров: olcRTC, WebTunnel, Reality, Hysteria2 и XHTTP. MIT.
+- **[Ghostlane](https://github.com/ghostlane-project/ghostlane)**, приложение. VPN-клиент для Android, iOS, macOS, Windows, Linux и роутеров: olcRTC, WebTunnel, VLESS Reality, XHTTP, Hysteria2, TUIC, AnyTLS, Trojan, Shadowsocks, VMess, WireGuard, AmneziaWG и MASQUE. MIT.
 - **[olcRTC](https://github.com/ghostlane-project/olcrtc)**, движок. Зашифрованный туннель внутри видеозвонка WebRTC: библиотека на Go и программа для командной строки. Apache-2.0.
 - **[Ядро Ghostlane](https://github.com/ghostlane-project/xray-rust)**, библиотека на Rust, на которой работают приложения. MPL-2.0.
 - **[Руководство](https://ghostlane-project.github.io/ru/)**, сайт: как поставить, настроить и что делать, если не работает.
