@@ -36,9 +36,22 @@
   </a>
 </p>
 
+## Measured in the open
+
+<p align="center">
+  <a href="https://ghostlane-project.github.io/benchmarks/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghostlane-project.github.io/benchmarks-card/latest/card-en-dark.svg">
+      <img src="https://ghostlane-project.github.io/benchmarks-card/latest/card-en-light.svg" width="100%" alt="Four engines side by side: memory with a large list of sites, memory with eight downloads, speed of eight downloads, processor time for 1 GB.">
+    </picture>
+  </a>
+</p>
+
+Every release is measured beside sing-box, Xray-core and mihomo, memory first. The [Benchmarks page](https://ghostlane-project.github.io/benchmarks/) has the charts, the numbers where another engine is ahead, and the script to repeat it all.
+
 ## The code
 
-- **[Ghostlane](https://github.com/ghostlane-project/ghostlane)**, the app. A VPN client for Android, iOS, macOS, Windows, Linux and routers: olcRTC, WebTunnel, Reality, Hysteria2 and XHTTP. MIT.
+- **[Ghostlane](https://github.com/ghostlane-project/ghostlane)**, the app. A VPN client for Android, iOS, macOS, Windows, Linux and routers: olcRTC, WebTunnel, VLESS Reality, XHTTP, Hysteria2, TUIC, AnyTLS, Trojan, Shadowsocks, VMess, WireGuard, AmneziaWG and MASQUE. MIT.
 - **[olcRTC](https://github.com/ghostlane-project/olcrtc)**, the engine. An encrypted tunnel that travels inside a WebRTC video call, as a Go library and a command-line program. Apache-2.0.
 - **[Ghostlane core](https://github.com/ghostlane-project/xray-rust)**, the Rust library under the apps. MPL-2.0.
 - **[The guide](https://ghostlane-project.github.io/)**, a site: how to install it, set it up, and what to do when it does not work.
